@@ -1,0 +1,38 @@
+{
+    "payload": {
+        "artists": [
+            {
+                "artist_mbid": "0d79fe8e-ba27-4859-bb8c-2f255f346853",
+                "artist_name": "BTS",
+                "listen_count": 512768
+            },
+            {
+                "artist_mbid": "f09d2950-e3c6-47b2-b21c-2bad2cd3f616",
+                "artist_name": "Agust D",
+                "listen_count": 114552
+            },
+            {
+                "artist_mbid": "e028fab5-39ae-4ed9-b8c2-c4344d88b171",
+                "artist_name": "Die drei ???",
+                "listen_count": 67035
+            },
+            {
+                "artist_mbid": "b3977da4-f899-4328-921b-ecc599a5618a",
+                "artist_name": "j‐hope",
+                "listen_count": 56900
+            },
+            {
+                "artist_mbid": null,
+                "artist_name": "RM, Youjeen",
+                "listen_count": 49575
+            }
+        ],
+        "count": 5,
+        "from_ts": 1795392000,
+        "last_updated": 1796313572,
+        "offset": 0,
+        "range": "week",
+        "to_ts": 1795996800,
+        "total_artist_count": 754045
+    }
+}

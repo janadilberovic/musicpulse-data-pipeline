@@ -1,0 +1,78 @@
+{
+    "payload": {
+        "count": 5,
+        "from_ts": 1795392000,
+        "last_updated": 1796313572,
+        "offset": 0,
+        "range": "week",
+        "recordings": [
+            {
+                "artist_mbids": [
+                    "0d79fe8e-ba27-4859-bb8c-2f255f346853"
+                ],
+                "artist_name": "BTS",
+                "caa_id": 44649457301,
+                "caa_release_mbid": "9643849e-1d87-49eb-bbf0-53336942d1b5",
+                "listen_count": 152996,
+                "recording_mbid": "6f33dc05-cdc0-4a2f-8039-e8fed082eec6",
+                "release_mbid": "bfa4553e-fa39-44b2-b17e-14f2875d352f",
+                "release_name": "ARIRANG",
+                "track_name": "SWIM"
+            },
+            {
+                "artist_mbids": [
+                    "0d79fe8e-ba27-4859-bb8c-2f255f346853"
+                ],
+                "artist_name": "BTS",
+                "caa_id": 44649457301,
+                "caa_release_mbid": "9643849e-1d87-49eb-bbf0-53336942d1b5",
+                "listen_count": 87612,
+                "recording_mbid": "98faaa53-eb11-4a49-9b69-33262055efb7",
+                "release_mbid": "bfa4553e-fa39-44b2-b17e-14f2875d352f",
+                "release_name": "ARIRANG",
+                "track_name": "NORMAL"
+            },
+            {
+                "artist_mbids": [
+                    "f09d2950-e3c6-47b2-b21c-2bad2cd3f616"
+                ],
+                "artist_name": "Agust D",
+                "caa_id": 35452891861,
+                "caa_release_mbid": "c9f9dcf6-d6da-433e-87a4-182620eb4208",
+                "listen_count": 72806,
+                "recording_mbid": "079a54bb-1a59-4e40-8456-7695b644d059",
+                "release_mbid": "a44bdae7-959e-4f9f-820d-3358021793db",
+                "release_name": "D‐DAY",
+                "track_name": "해금"
+            },
+            {
+                "artist_mbids": [
+                    "0d79fe8e-ba27-4859-bb8c-2f255f346853"
+                ],
+                "artist_name": "BTS",
+                "caa_id": 44649396012,
+                "caa_release_mbid": "20af35dd-dda2-47de-8ea5-78211c0dfe9c",
+                "listen_count": 70019,
+                "recording_mbid": "6f33dc05-cdc0-4a2f-8039-e8fed082eec6",
+                "release_mbid": "bfa4553e-fa39-44b2-b17e-14f2875d352f",
+                "release_name": "ARIRANG",
+                "track_name": "SWIM"
+            },
+            {
+                "artist_mbids": [
+                    "0d79fe8e-ba27-4859-bb8c-2f255f346853"
+                ],
+                "artist_name": "BTS",
+                "caa_id": 44649457301,
+                "caa_release_mbid": "9643849e-1d87-49eb-bbf0-53336942d1b5",
+                "listen_count": 61518,
+                "recording_mbid": "53b9351d-c7af-4755-9f16-5549bb91d125",
+                "release_mbid": "efb0cfe1-ac49-449d-bbe2-2121cac844d8",
+                "release_name": "ARIRANG",
+                "track_name": "Come Over"
+            }
+        ],
+        "to_ts": 1795996800,
+        "total_recording_count": 3226087
+    }
+}
